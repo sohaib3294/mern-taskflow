@@ -1,5 +1,9 @@
 # TaskFlow — MERN Task Manager
 
+![Cover](https://sohaib3294.github.io/images/mern-taskflow.svg)
+
+**Live Demo:** [https://mern-taskflow-beta.vercel.app](https://mern-taskflow-beta.vercel.app)
+
 Full-stack task manager: register/login (JWT), personal tasks with priority and status, protected API.
 
 ## Stack
